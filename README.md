@@ -1,5 +1,7 @@
 # Affirmative Resolution of Problem 4.5 (A. G. Kusraev) from Plichko & Popov (2012)
 
+[![unsolved-science PR #4910](https://img.shields.io/badge/unsolved--science-PR%20%234910-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4910)
+
 Standalone, first-principles **Lean 4 (`v4.36.0`, `Init`-only, zero external imports)** formalization and Python verification of the affirmative resolution of **Section 4, Problem 4.5** (posed by **A. G. Kusraev**, pp. 206–207) from A. M. Plichko and M. M. Popov, *Some open problems on Banach spaces*, *Matematychni Studii* **38**(2), 2012, pp. 203–211 (`FORM-20755`).
 
 ## Problem Statement (Verbatim, pp. 206–207)

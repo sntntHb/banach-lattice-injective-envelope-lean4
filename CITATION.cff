@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Affirmative Resolution of Problem 4.5 (A. G. Kusraev) from Plichko & Popov (2012)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/banach-lattice-injective-envelope-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"

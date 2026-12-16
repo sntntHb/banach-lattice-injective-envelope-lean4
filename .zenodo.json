@@ -1,0 +1,16 @@
+{
+  "title": "Affirmative Resolution of Problem 4.5 (A. G. Kusraev) from Plichko & Popov (2012)",
+  "description": "Standalone, first-principles Lean 4 (v4.36.0, Init-only, zero external imports) formalization and Python verification of the affirmative resolution of Section 4, Problem 4.5 (posed by A. G. Kusraev, pp. 206–207) from A. M. Plichko and M. M. Popov, Some open problems on Banach spaces, Matematychni Studii 38(2), 2012, pp. 203–211 (FORM-20755).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
